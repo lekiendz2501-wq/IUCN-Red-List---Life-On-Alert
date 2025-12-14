@@ -1,0 +1,313 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Giúp tính toán kích thước chính xác hơn */
+}
+
+#name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 70px;
+    margin-right: 200px;
+
+}
+#logo{
+    height: 150px;
+    width: 150px;
+}
+
+#posit{
+    height: 50px;
+    width: 100%; 
+    background-color: #ffe2b7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+body{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8xEL697BC-xSzZGWY-VbzLORm92pQS1iLYQ&s);
+}
+#head{
+    display: flex;
+    justify-content: space-around;
+    height: 100px;
+    width: 100%;
+    background-image: url(https://cdn-media.sforum.vn/storage/app/media/ctvseo_15/Background%20cute/background-cute-74.jpeg);
+    align-items: center;
+    position: sticky;
+    top: 0px;
+}
+#name:hover {
+    transform: translateY(-10px);
+
+    cursor: pointer;      
+}
+.bar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 1000px;
+
+}
+.N{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    font-size: 25px;
+}
+.bar-left{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 300px;
+
+}
+
+.home-left{
+    display: flex;
+    justify-content: center;
+            width: 500px ;
+
+}
+.homeright{
+        display: flex;
+    justify-content: center;
+        margin-left: 100px;
+}
+#login{
+    font-size:30px;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+}
+.signin{
+    font-size:30px;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+
+}
+
+
+.d1{
+    font-size:30px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+
+}
+.d1:hover {
+    cursor: pointer;  
+    color: rgb(4, 0, 255);
+}
+
+#saola{
+    height: 1000%px;
+    width: 1922.5px;
+
+
+}
+
+.dk{
+    height: 2px;
+    width: 1600px;
+        margin-top: 40px;
+    margin-left: 150px;
+    background-color: rgb(73, 58, 58);
+}
+button#trans{
+        font-size:15px;
+    height: 40px;
+    width: 100px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border: 3px solid #616161; 
+    margin-right: 30px;
+}
+button#trans:hover{
+        text-decoration: underline; 
+    cursor: pointer;  
+        border-color: #d2d2d2;
+    box-shadow: 0 0 20px #0a0a0a;  
+}
+.why{
+        font-size: 50px;
+}
+
+.bs{
+    height: 600px;
+    width: 800px;
+    background-color: rgba(98, 158, 108, 0.845);
+    margin-top: 40px;
+       border-radius: 3%;
+}
+.bs2{
+    height: 600px;
+    width: 800px;
+    background-color: rgba(229, 227, 167, 0.83);
+    margin-top: 40px;
+    margin-left: 30px;  
+           border-radius: 3%; 
+}
+.center{
+    justify-content: center;
+    display: flex;
+    height: 700px;
+    width: 1800px;
+    margin-left: 70px;
+    border-radius: 10px;
+        background-image: url(https://marketplace.canva.com/EAFhwfMq3ds/1/0/1600w/canva-colorful-cute-cats-illustration-desktop-wallpaper-KBBZLdpjLcM.jpg);
+}
+.text{
+    font-size: 32px;
+    margin-top: 20px;
+}
+.ani{
+    justify-content: space-around;
+    display: flex;
+    margin-top: 40px;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/007/162/597/non_2x/green-fresh-grass-herb-seamless-repeat-background-chamomile-in-grass-texture-summer-spring-meadow-lawn-sward-illustration-eco-template-vegan-nature-free-vector.jpg);
+    height: 700px;
+    width: 100%;
+            display: flex;
+    justify-content: space-around;
+    align-items: center;
+        border: 3px solid #000000; 
+}
+.ani1{
+    height: 600px;
+    width: 500px;
+    border: 3px solid #858585; 
+        background-color: #ffffff;
+    background-image: url(https://wallpapers.com/images/hd/cute-flower-1920-x-1920-background-44epjv2p1gn4s6z4.jpg);
+} 
+.pity{
+    height: 50px;
+    width: 50px; 
+    background-color: red;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-family:sans-serif;
+    border-radius: 100%;
+}
+.name{
+    font-size: 40px;
+    margin-left: 30px;
+}
+.top{
+        display: flex;
+    align-items: center;               
+    margin-top: 10px;
+}
+.tex{
+    font-size: 25px;
+    margin-top: 20px;
+
+}
+.texx{
+    font-size: 25px;
+    margin-top: 10px;
+
+}
+.ani1:hover {
+    text-decoration: underline; 
+    cursor: pointer;  
+        border-color: #d2d2d2;
+    box-shadow: 0 0 20px #0a0a0a;   
+}
+#board{
+    justify-content: space-around;
+    display: flex;
+    margin-top: 40px;
+    background-color: #ffee0062;
+    height: 600px;
+    width: 100%;
+    display: list-item;
+    justify-content: center;
+    border: 3px solid #000000; 
+    font-size: 70px;
+}
+.textinfo{
+    font-size: 50px;
+}    
+#items{
+    background-color: #ffee0062;
+    height: 500px;
+    width: 100%;
+    margin-top: 70px;
+        display: flex;
+        justify-content: space-around;
+    flex-wrap: wrap;
+    height: 380px;
+}
+.item{
+    font-size: 30px; 
+}
+.num{
+       font-size: 60px; 
+}
+.things{
+    background-color: #6e681062;
+    margin-top: 20px;
+    height: 150px;
+    width: 310px;
+    display: flex;
+    justify-content: space-between; 
+}
+.thingss{
+    background-color: #6e681062;
+    margin-top: 20px;
+    height: 170px;
+    width: 600px;
+    display: flex;
+    justify-content: space-between; 
+}
+.things:hover {
+    cursor: pointer;  
+        border-color: #d2d2d2;
+    box-shadow: 0 0 20px #0a0a0a;   
+}
+.thingss:hover {
+    cursor: pointer;  
+        border-color: #d2d2d2;
+    box-shadow: 0 0 20px #0a0a0a;   
+}
+.ti{
+    font-size: 50px;
+        margin-top: 40px;
+}
+.info{
+    height: 170px;
+    width: 900px;
+    font-size: 35px;
+    margin-top: 15px;
+
+}
+#fntext{
+    height: 570px;
+    width: 100%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-image: url(https://cdn-media.sforum.vn/storage/app/media/ctvseo_15/Background%20cute/background-cute-74.jpeg);
+}
+.risk{
+    height: 470px;
+    width: 1000px;
+    background-color: #acacac62;
+}
+button#feedback{
+        font-size:15px;
+    height: 40px;
+    width: 100px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border: 3px solid #616161; 
+    margin-right: 30px;
+}
+#feedback:hover {
+    cursor: pointer;  
+        border-color: #d2d2d2;
+    box-shadow: 0 0 20px #0a0a0a;   
+}
